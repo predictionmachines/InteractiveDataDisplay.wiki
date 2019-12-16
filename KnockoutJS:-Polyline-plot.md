@@ -15,7 +15,7 @@ _Remark: Length of iddX and iddY must be the same. The plot will not be drawn un
 
 Optional bindings:
 * iddStroke (string) - a color of the polyline (e.g. "red","#FF0000",...)
-* iddThickness (nymber) - a thickness of the polyline
+* iddThickness (number) - a thickness of the polyline
 * iddLineCap (string) - the shape of polyline ends
 
     Allowed values:
