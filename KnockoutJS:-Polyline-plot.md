@@ -67,7 +67,7 @@ You may try to open and explore the interactive sample at the bottom of the page
         LineJoin: ko.observable("round"),
         LineJoinsToChoose: ["bevel", "round", "miter"],
 
-        LineDashManual: ko.observable([1,1]),
+        LineDashManual: ko.observable([2,2]),
         LineDashManualChoice: [ [2,2], [10, 5], [10, 5, 2, 5], [25, 10], [25, 10, 2, 10], [25, 10, 2, 10, 2, 10] ],
 
         LineDashWords: ko.observable("dot"),
