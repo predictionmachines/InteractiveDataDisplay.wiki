@@ -13,7 +13,10 @@ In HTML, a boundary line plot is indicated by the attribute ``data-idd-plot="bou
 </script>
 
 <div id="chart" data-idd-plot="chart" style="width: 800px; height: 600px;">    
-  <div data-idd-plot='boundaryLine' data-bind="iddX: 4"></div>
+  <div data-idd-plot="boundaryLine" data-idd-style="stroke: red; thickness: 2" id="x10">
+    x
+    10
+  </div>
 </div>
 ```
 ### Properties
