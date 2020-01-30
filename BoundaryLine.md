@@ -26,4 +26,4 @@ Mandatory properties:
 
 Optional properties:
 - `thickness` defines thickness of the line in pixels; default thickness is 1 pixel.  
-- `stroke` is a string color parsed as CSS color [value] (https://developer.mozilla.org/en-US/docs/Web/CSS/color_value); default value is `'#4169ed'`.
+- `stroke` is a string color parsed as CSS color [value](https://developer.mozilla.org/en-US/docs/Web/CSS/color_value); default value is `'#4169ed'`.
