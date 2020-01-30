@@ -5,4 +5,4 @@
 * `iddPlotTitles` provides titles for each property of the plot .
 * `iddEditorColorPalette` to assign a color palette to the color palette editor instance.
 * `iddPlotOrder` (integer) value that controls plots order.
-* `iddVisibleRegion` (string) sets a visible region. Notation: "x_leftmost x_right y_lowest y_highest"
+* `iddAutoFitMode` (string) allows to set a visible region for a master plot. Switches between three modes: 1. fit-to-view is enabled for a master plot ("enable" value, is set by default); 2. fit-to-view is disabled for a master plot ("disable" value); 3. fit-to-view is enabled, but constraints are applied. Notation: "bounds(x_left, x_right, y_low, y_high)". Values can be numbers or special 'auto' string.
